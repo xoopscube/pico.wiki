@@ -19,7 +19,7 @@ logs, and notifies administrators about errors. Here's how it functions:
    - When serious errors occur, the `pico_notify_webmasters()` function is called
    - This function:
      - Identifies all webmasters and module administrators
-     - Sends them private messages through the XOOPS messaging system
+     - Sends them private messages through the XOOPSCUBE Message system
      - Sends email notifications to administrator email addresses
      - Formats error details including file, line number, and error message
 
